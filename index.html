@@ -3,15 +3,49 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fastly Demo Site</title>
+  <title>Surf & Climb – Fastly Demo</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Fastly Demo Site</h1>
-  <p class="version">Versione contenuto: <strong>v1</strong></p>
-  <p>Pagina di test per demo CDN: cache, purge, TTL, header.</p>
-  <ul>
-    <li><a href="page2.html">Pagina 2</a></li>
-  </ul>
+  <header class="nav">
+    <div class="logo">🌊 Surf<span>&</span>Climb 🧗</div>
+    <nav><a href="./" class="active">Home</a><a href="page2.html">Climb</a></nav>
+  </header>
+
+  <section class="hero surf">
+    <h1>Onde all'alba,<br>falesia al tramonto.</h1>
+    <p>Spot, vie e attrezzatura per chi vive tra mare e roccia.</p>
+    <span class="badge">Versione contenuto: <strong>v1</strong></span>
+  </section>
+
+  <main class="container">
+    <div class="cards">
+      <article class="card">
+        <div class="icon">🏄</div>
+        <h3>Surf spot</h3>
+        <p>Banzai Santa Marinella, Capo Linaro, Levante: condizioni e stagioni migliori.</p>
+      </article>
+      <article class="card">
+        <div class="icon">⛰️</div>
+        <h3>Falesie</h3>
+        <p>Sperlonga, Gaeta, Ferentillo: vie dal 5c all'8a per ogni livello.</p>
+      </article>
+      <article class="card">
+        <div class="icon">🎒</div>
+        <h3>Gear</h3>
+        <p>Rinvii, corde, mute e tavole: cosa portare e come sceglierlo.</p>
+      </article>
+    </div>
+
+    <section id="inspector" class="inspector">
+      <h2>⚡ Cache Inspector</h2>
+      <p class="muted">Header di risposta di questa pagina, letti in tempo reale.</p>
+      <table><tbody id="hdrs"><tr><td>Caricamento…</td></tr></tbody></table>
+      <button type="button" id="refresh">Ricarica header</button>
+    </section>
+  </main>
+
+  <footer>Surf & Climb · Demo site per test CDN</footer>
+  <script src="inspector.js"></script>
 </body>
 </html>
