@@ -3,15 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Fastly Demo Site</title>
+  <title>Climb – Surf & Climb</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Fastly Demo Site</h1>
-  <p class="version">Versione contenuto: <strong>v1</strong></p>
-  <p>Pagina di test per demo CDN: cache, purge, TTL, header.</p>
-  <ul>
-    <li><a href="page2.html">Pagina 2</a></li>
-  </ul>
+  <header class="nav">
+    <div class="logo">🌊 Surf<span>&</span>Climb 🧗</div>
+    <nav><a href="./">Home</a><a href="page2.html" class="active">Climb</a></nav>
+  </header>
+
+  <section class="hero climb">
+    <h1>Calcare, mare<br>e una buona sicura.</h1>
+    <p>Le falesie del centro Italia con vista sul mare.</p>
+    <span class="badge">Versione contenuto: <strong>v1</strong></span>
+  </section>
+
+  <main class="container">
+    <div class="cards">
+      <article class="card"><div class="icon">🪨</div><h3>Sperlonga</h3><p>Calcare a picco sul mare, vie tecniche e strapiombi.</p></article>
+      <article class="card"><div class="icon">🌅</div><h3>Gaeta – Montagna Spaccata</h3><p>Placche e diedri sopra l'acqua, da evitare in piena estate.</p></article>
+      <article class="card"><div class="icon">🌲</div><h3>Ferentillo</h3><p>Grande varietà di settori e gradi, ottima tutto l'anno.</p></article>
+    </div>
+
+    <section id="inspector" class="inspector">
+      <h2>⚡ Cache Inspector</h2>
+      <p class="muted">Header di risposta di questa pagina, letti in tempo reale.</p>
+      <table><tbody id="hdrs"><tr><td>Caricamento…</td></tr></tbody></table>
+      <button type="button" id="refresh">Ricarica header</button>
+    </section>
+  </main>
+
+  <footer>Surf & Climb · Demo site per test CDN</footer>
+  <script src="inspector.js"></script>
 </body>
 </html>
