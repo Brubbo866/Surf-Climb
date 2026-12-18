@@ -42,3 +42,10 @@ body { font-family: "Segoe UI", system-ui, sans-serif; color: #1d2733; backgroun
 footer { text-align: center; padding: 26px; color: #6b7a89; font-size: .9rem; }
 footer a { color: #386c96; }
 @media (max-width: 650px) { .nav { flex-direction: column; align-items: flex-start; } .nav nav { gap: 16px; } .hero { padding: 60px 6% 75px; } .gallery { grid-template-columns: 1fr; } .photo-card img { height: 230px; } .inspector { padding: 18px; } }
+.inspector-controls { display: grid; gap: 9px; margin: 16px 0 20px; }
+.inspector-controls label { font-weight: 600; }
+.inspector-controls select { width: 100%; max-width: 440px; padding: 10px; border-radius: 8px; border: 1px solid #8fb8de; background: #fff; color: #0b1f33; font: inherit; }
+.inspector-controls .checkline { display: flex; align-items: center; gap: 10px; font-size: .92rem; font-weight: 400; }
+.inspector-controls input { width: 18px; height: 18px; }
+.inspector-status { color: #cfe3f5; font-size: .9rem; }
+.inspector button:disabled { opacity: .6; cursor: wait; }
